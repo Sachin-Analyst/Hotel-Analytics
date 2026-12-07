@@ -40,6 +40,16 @@ This project addresses inconsistent revenue generation across luxury and busines
 - *Platform Contribution Analysis*
 - *Strategic Insights*
 
+## Recommendations
+
+**What the data showed**
+- Atliq Exotica generated the highest revenue in the business category: ₹15,70,350, or 31.75% of June revenue.
+- "MakeYourTrip" contributed 30% of revenue in week 27.
+- Revenue is more stable in major hubs like Bangalore and Mumbai, especially for business properties.
+
+**What to do next**
+1. **Replicate the success of Atliq Exotica** across other business-category properties to stabilise overall income.
+2. **Strengthen the partnership with high-performing platforms like "MakeYourTrip"**, the main driver of booking volume and weekly revenue growth.
 
 ## Installation
 
@@ -68,3 +78,8 @@ To explore or modify this Excel project:
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details
+
+
+## ## Last updated on December 7, 2026
+- Included Recommendation and what to do next in clear information.
+
